@@ -1,0 +1,1 @@
+INDEX VERSION 1.134+E:\Softech Class WorkPlace\SeleniumTutorial\.metadata\.plugins\org.eclipse.jdt.core
